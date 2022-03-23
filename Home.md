@@ -1,0 +1,2 @@
+# Welcome to the Food-corner
+### here this website design is specially designed for that Restaurant that has the skills to improve the business worldwide which is very important for the growth of the business. All these types of restaurants like to promote the business globally and try to attract more visitors as much as they can. this process is very important for the growth of the business which is quite an interesting process to develop the business globally. 
